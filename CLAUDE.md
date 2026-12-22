@@ -27,8 +27,12 @@ screenshots in `images/`.
   Tencent app store page (`sj.qq.com/appdetail/com.tal.bixin.family`), and text
   stored unencrypted in the official Android package (`resources.arsc` and the
   UTF-16 strings in `lib/armeabi-v7a/libapp.so`).
+- Many screens are web pages at `https://api.edstars.com.cn/mbxpp/#<route>` (for
+  example `/app-tab/device`, `/url-control`). They render in a browser at phone
+  size without logging in, but account data is blank. Only view them: do not
+  submit forms or call the API.
 - The Android package has a commercial protection layer. Do not unpack or
   bypass it, and do not commit the package.
-- Mark every section of the guide as "Seen" (label and position visible in a
-  screenshot) or "Text only" (label found in the app, position not confirmed).
+- Mark every section of the guide as "Seen (store)", "Seen (live)" (label and
+  position visible in a store screenshot or a rendered page) or "Text only" (label found in the app, position not confirmed).
   Quote Chinese labels exactly as the app writes them.
